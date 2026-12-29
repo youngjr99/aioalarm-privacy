@@ -31,4 +31,5 @@ We may update this Privacy Policy from time to time. Any updates will be posted 
 
 ## 8. Contact Us
 If you have any questions about this Privacy Policy, please contact us at:
-**youngjr99@gmail.com**
+**aio.alarm@outlook.com**
+
