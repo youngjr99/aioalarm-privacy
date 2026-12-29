@@ -1,0 +1,2 @@
+# aioalarm-privacy
+aioalarm-legal
